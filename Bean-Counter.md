@@ -1,11 +1,13 @@
 Welcome to the bean_counter wiki!
 
-What is it?
+## What is it?
 This is a simple accountant app, built to ease out our traditional business gst filing process.
 
 it cumulates transactions from 2 sheets one to track sales other for purchase and generates monthly report.
 of the below format 
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+<google-sheets-html-origin>
+<style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 GSTIN | GSTNUMBER |   |   |   |  
 -- | -- | -- | -- | -- | --
