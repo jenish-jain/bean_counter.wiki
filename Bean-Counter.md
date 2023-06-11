@@ -7,7 +7,7 @@ it cumulates transactions from 2 sheets one to track sales other for purchase an
 of the below format 
 
 <google-sheets-html-origin>
-<style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
 GSTIN | GSTNUMBER |   |   |   |  
 -- | -- | -- | -- | -- | --
@@ -71,6 +71,5 @@ sr no. | Name of state | I.G.S.T | C.G.S.T | S.G.S.T | Total Tax
   | Maharashtra | 8080 | 0 | 0 | 8080
   | Rajasthan | 2561 | 0 | 0 | 2561
   |   |   |   |   |  
-  | TOTAL | 8726 | 1587 | 1587 | 11900
 
 
